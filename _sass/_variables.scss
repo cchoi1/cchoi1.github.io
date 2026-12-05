@@ -13,11 +13,8 @@ $paragraph-indent           : false; // true, false (default)
 $indent-var                 : 1.3em;
 
 /* system typefaces */
-/* Matches the research-figure style: Futura (sans) + Garamond (serif).
-   Jost / EB Garamond are web-font stand-ins loaded in _includes/head/custom.html
-   for visitors without Futura/Garamond installed. */
-$serif                      : "EB Garamond", Garamond, Georgia, Times, serif;
-$sans-serif                 : Futura, "Jost", "Helvetica Neue", Helvetica, Arial, sans-serif;
+$serif                      : Georgia, Times, serif;
+$sans-serif                 : -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
 $monospace                  : Monaco, Consolas, "Lucida Console", monospace;
 
 /* sans serif typefaces */
@@ -50,18 +47,6 @@ $type-size-8                : 0.625em;  // ~10px
    Colors
    ========================================================================== */
 
-/* AF palette (from figures/color_palette.py). These are soft tones: use them
-   for fills/borders; the -ink variants are darkened for readable text. */
-$af-sky                     : #81B8E9;
-$af-seafoam                 : #93D8C9;
-$af-blush                   : #F1E2DD;
-$af-sand                    : #E3BD98;
-$af-rose                    : #DAAAC3;
-$af-warm-gray               : #A8A6A5;
-$af-sky-ink                 : mix(#000, $af-sky, 45%);
-$af-seafoam-ink             : mix(#000, $af-seafoam, 50%);
-$af-rose-ink                : mix(#000, $af-rose, 45%);
-
 $gray                       : #7a8288;
 $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
@@ -75,7 +60,7 @@ $code-background-color-dark : $light-gray;
 $text-color                 : $dark-gray;
 $border-color               : $lighter-gray;
 
-$primary-color              : $af-sky-ink;
+$primary-color              : #7a8288;
 $success-color              : #62c462;
 $warning-color              : #f89406;
 $danger-color               : #ee5f5b;
@@ -105,9 +90,9 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : $af-sky-ink;
+$link-color                 : $info-color;
 $link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : $link-color;
+$link-color-visited         : mix(#fff, $link-color, 25%);
 $masthead-link-color        : $primary-color;
 $masthead-link-color-hover  : mix(#000, $primary-color, 25%);
 
