@@ -243,3 +243,21 @@
     }
   }
 }
+
+/* AF palette accents for the publications list */
+.archive__subtitle {
+  border-bottom: 2px solid $af-sand;
+}
+.archive__item-venue { color: $af-seafoam-ink; }
+.archive__item-award { display: block; color: $af-rose-ink; font-weight: 500; }
+.archive__item-teaser {
+  border: 1px solid $af-warm-gray;
+  border-radius: 6px;
+  width: 100%;
+}
+.page__taxonomy-item {
+  background-color: $af-blush;
+  border-color: $af-blush;
+  &.SelectedPapers { background-color: mix(#fff, $af-sky, 55%); border-color: mix(#fff, $af-sky, 55%); }
+}
+.masthead { border-bottom: 2px solid $af-sky; }

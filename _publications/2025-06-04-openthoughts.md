@@ -10,7 +10,7 @@ date: 2025-06-04
 venue: "arXiv preprint"
 preprint: "arXiv"
 header:
-  teaser: "papers/autoft/autoft.png"
+  teaser: "papers/openthoughts/openthoughts.png"
 paper: "https://arxiv.org/abs/2506.04178"
 code: ""
 twitter: ""

@@ -10,7 +10,7 @@ date: 2026-01-01
 venue: "Proceedings of the 43rd International Conference on Machine Learning (ICML 2026)"
 preprint: ""
 header:
-  teaser: "papers/autoft/autoft.png"
+  teaser: "papers/anchored-self-play/anchored-self-play.png"
 paper: "https://icml.cc/virtual/2026/poster/62051"
 code: ""
 twitter: ""

@@ -20,14 +20,14 @@
       {% else %}
         "{{ teaser | prepend: '/images/' | prepend: base_path }}"
       {% endif %}
-      style="align:left; border: 1px solid #d3d3d3; border-style: outset; width: 100%;" alt="{{ title }}" />
+      class="archive__item-teaser" alt="{{ title }}" />
     </div>
     <div style="flex:3.5;"> <!-- Adjusted the flex value from 4 to 3 -->
       <b class="archive__item-subtitle" itemprop="headline">{{ title }}</b>
       <p class="archive__item-publication" itemprop="description">{{ post.authors_before }}<b>Caroline Choi{% if post.is_cofirst %}*{% endif %}</b>{{ post.authors_after }}</p>
-      {% if post.venue and post.venue != "" %}<span class="archive__item-publication" itemprop="description" style="color:#175E54">{{ post.venue }}</span>
+      {% if post.venue and post.venue != "" %}<span class="archive__item-publication archive__item-venue" itemprop="description">{{ post.venue }}</span>
       {% else %}<span class="archive__item-publication" itemprop="description">{{ post.preprint }}</span>{% endif %}
-      {% if post.award and post.award != "" %}<span class="archive__item-publication" itemprop="description" style="color:red">{{ post.award }} 🎉</span>{% endif %}
+      {% if post.award and post.award != "" %}<span class="archive__item-publication archive__item-award" itemprop="description">{{ post.award }} 🎉</span>{% endif %}
       <br>
       <p class="archive__item-publication" itemprop="description">{{ post.tldr }}</p>
       {% if post.categories %}
