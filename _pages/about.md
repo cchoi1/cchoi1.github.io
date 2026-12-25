@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 Hi! I'm Caroline, a third-year CS PhD student at Stanford University, where I'm fortunate to be advised by [Ludwig Schmidt](https://people.csail.mit.edu/ludwigs/) and [Tengyu Ma](https://ai.stanford.edu/~tengyuma/).
-I work on LLMs for non-verifiable tasks, such as open-ended decision making [[1](https://arxiv.org/abs/2612.02437)], and self-improvement through self-play and synthetic data [[2](https://icml.cc/virtual/2026/poster/62051), [3](https://arxiv.org/abs/2506.04178)].
+I work on LLMs for non-verifiable tasks, such as open-ended decision making [[1](https://arxiv.org/abs/2612.02437)], and self-improvement through self-play and synthetic data [[2](https://proceedings.mlr.press/v306/choi26f.html), [3](https://arxiv.org/abs/2506.04178)].
 I am supported by an NSF Graduate Research Fellowship and a Stanford EDGE Fellowship.
 
 Previously, I completed my M.S. in Computer Science and B.S. in Mathematics at Stanford, where I was advised by [Chelsea Finn](https://ai.stanford.edu/~cbfinn/) in the [IRIS lab](https://irislab.stanford.edu).
@@ -21,7 +21,7 @@ Publications & Preprints
   <span style="font-size:4mm;">[paper](https://arxiv.org/abs/2612.02437) | [code](https://github.com/cchoi1/fuzzy-decision-bench) | [website](https://cchoi1.github.io/fuzzy-decision-bench/)</span>
 1. <span style="font-weight:bold;">Anchored Self-Play for Code Repair</span><br>
   <span style="font-size:4mm;"><strong>Caroline Choi</strong>, Zeyneb N. Kaya, Shirley Wu, Tengyu Ma, Tatsunori Hashimoto, Ludwig Schmidt. *ICML*, 2026 · *ICLR 2026 RSI Workshop* <span style="color:red;">(Spotlight)</span></span><br>
-  <span style="font-size:4mm;">[paper](https://icml.cc/virtual/2026/poster/62051) | [code](https://github.com/cchoi1/anchored_self_play)</span>
+  <span style="font-size:4mm;">[paper](https://proceedings.mlr.press/v306/choi26f.html) | [code](https://github.com/cchoi1/anchored_self_play)</span>
 1. <span style="font-weight:bold;">OpenThoughts: Data Recipes for Reasoning Models</span><br>
   <span style="font-size:4mm;">Etash Guha, Ryan Marten, Sedrick Keh, et al., including <strong>Caroline Choi</strong>. *ICLR*, 2026 <span style="color:red;">(Oral)</span></span><br>
   <span style="font-size:4mm;">[paper](https://arxiv.org/abs/2506.04178) | [code](https://github.com/open-thoughts/open-thoughts) | [website](https://openthoughts.ai)</span>

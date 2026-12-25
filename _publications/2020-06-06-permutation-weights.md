@@ -13,7 +13,7 @@ preprint: 'arXiv'
 header: 
   teaser: 'papers/permutation-weights/permutation-weights.png'
 paper: 'https://arxiv.org/pdf/1809.07398.pdf'
-code: ''
+code: 'https://github.com/cchoi1/permutation-weights'
 twitter: ''
 link: ''
 video: ''

@@ -13,7 +13,7 @@ preprint: 'arXiv'
 header: 
   teaser: 'papers/class-numbers/class-numbers.png'
 paper: 'https://arxiv.org/abs/2007.08756'
-code: '' 
+code: 'https://github.com/cchoi1/class-numbers' 
 twitter: ''
 link: ''
 video: ''

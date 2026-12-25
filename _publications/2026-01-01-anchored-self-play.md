@@ -11,10 +11,10 @@ venue: "ICML 2026 · ICLR 2026 Workshop on Recursive Self-Improvement"
 preprint: ""
 header:
   teaser: "papers/anchored-self-play/anchored-self-play.png"
-paper: "https://icml.cc/virtual/2026/poster/62051"
+paper: "https://proceedings.mlr.press/v306/choi26f.html"
 code: "https://github.com/cchoi1/anchored_self_play"
 twitter: ""
-link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=f4G8d00AAAAJ&citation_for_view=f4G8d00AAAAJ:roLk4NBRz8UC"
+link: ""
 video: ""
 categories:
   - LLMs
