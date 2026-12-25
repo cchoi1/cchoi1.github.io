@@ -47,7 +47,6 @@ footer { margin-top: 56px; color: var(--soft); font-size: 1rem; }
 .single .authors { margin-top: 20px; }
 .single .links { margin-top: 10px; }
 .tldr { margin-top: 28px; }
-.figure { display: block; width: 100%; height: auto; margin-top: 40px; }
 
 @media (max-width: 640px) {
   body { font-size: 1.125rem; }

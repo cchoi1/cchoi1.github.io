@@ -9,7 +9,6 @@
   <p class="venue">{% include paper-venue.html p=page %}</p>
   {% include paper-links.html p=page %}
   <p class="tldr">{{ page.tldr }}</p>
-  {% if page.header.teaser %}<img class="figure" src="/images/{{ page.header.teaser }}" alt="Figure from {{ page.title | escape }}">{% endif %}
   {{ content }}
 </main>
 </body>
