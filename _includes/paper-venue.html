@@ -1,0 +1,1 @@
+{% assign y = include.p.date | date: "%Y" %}{{ include.p.venue }}{% unless include.p.venue contains "20" or include.row %}, {{ y }}{% endunless %}{% if include.p.award and include.p.award != "" %} · <span class="award">{{ include.p.award }}</span>{% endif %}

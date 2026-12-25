@@ -1,0 +1,9 @@
+<li class="paper">
+  <span class="year">{{ include.year }}</span>
+  <div>
+    <h3><a href="{{ include.p.url }}">{{ include.p.title }}</a></h3>
+    <p class="authors">{% include paper-authors.html p=include.p short=true %}</p>
+    <p class="venue">{% include paper-venue.html p=include.p row=true %}</p>
+    {% include paper-links.html p=include.p %}
+  </div>
+</li>

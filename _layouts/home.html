@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>{% include home-head.html %}</head>
+<body>
+<main>
+  <header class="intro">
+    <img class="photo" src="/images/caroline_choi_portrait.jpg" alt="Caroline Choi" width="400" height="500">
+    <div>
+      <h1>Caroline Choi</h1>
+      {{ content }}
+      <nav class="links" aria-label="Profiles">
+        <a href="mailto:{{ site.author.email }}">Email</a>
+        <a href="/files/Caroline_Choi_CV.pdf">CV</a>
+        <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+        <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+        <a href="https://x.com/{{ site.author.twitter }}">X</a>
+        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+  {% assign pubs = site.publications | sort: "date" | reverse %}
+  <section>
+    <h2>Research</h2>
+    <ul>{% assign last = "" %}{% for p in pubs %}{% unless p.categories contains "Mathematics" %}{% assign dy = p.date | date: "%Y" %}{% assign yr = p.pub_year | default: dy %}{% if yr == last %}{% assign show = "" %}{% else %}{% assign show = yr %}{% endif %}{% assign last = yr %}{% include paper-row.html p=p year=show %}{% endunless %}{% endfor %}</ul>
+  </section>
+  <section>
+    <h2>Mathematics</h2>
+    <ul>{% assign last = "" %}{% for p in pubs %}{% if p.categories contains "Mathematics" %}{% assign dy = p.date | date: "%Y" %}{% assign yr = p.pub_year | default: dy %}{% if yr == last %}{% assign show = "" %}{% else %}{% assign show = yr %}{% endif %}{% assign last = yr %}{% include paper-row.html p=p year=show %}{% endif %}{% endfor %}</ul>
+  </section>
+  <footer>* Equal contribution</footer>
+</main>
+</body>
+</html>

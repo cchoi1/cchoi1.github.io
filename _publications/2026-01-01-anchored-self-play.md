@@ -2,7 +2,7 @@
 title: "Anchored Self-Play for Code Repair"
 authors_before: ""
 authors_after: ", Zeyneb N. Kaya, Shirley Wu, Tengyu Ma, Tatsunori Hashimoto, Ludwig Schmidt"
-award: "Spotlight (RSI Workshop)"
+award: "Spotlight"
 collection: publications
 permalink: /publication/anchored-self-play
 tldr: "Anchored Self-Play studies self-play training for code repair by grounding model improvement with anchor signals to improve reliability."
