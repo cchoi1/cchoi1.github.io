@@ -24,8 +24,10 @@
     <ul>{% assign last = "" %}{% for p in pubs %}{% unless p.categories contains "Mathematics" %}{% assign dy = p.date | date: "%Y" %}{% assign yr = p.pub_year | default: dy %}{% if yr == last %}{% assign show = "" %}{% else %}{% assign show = yr %}{% endif %}{% assign last = yr %}{% include paper-row.html p=p year=show %}{% endunless %}{% endfor %}</ul>
   </section>
   <section>
-    <h2>Mathematics</h2>
-    <ul>{% assign last = "" %}{% for p in pubs %}{% if p.categories contains "Mathematics" %}{% assign dy = p.date | date: "%Y" %}{% assign yr = p.pub_year | default: dy %}{% if yr == last %}{% assign show = "" %}{% else %}{% assign show = yr %}{% endif %}{% assign last = yr %}{% include paper-row.html p=p year=show %}{% endif %}{% endfor %}</ul>
+    <h2>Earlier work in mathematics</h2>
+    <ul class="brief">{% for p in pubs %}{% if p.categories contains "Mathematics" %}
+      <li><a href="{{ p.url }}">{{ p.title }}</a>, <em>{{ p.venue | replace: "American Mathematical Society", "AMS" }}</em>, {{ p.date | date: "%Y" }}</li>{% endif %}{% endfor %}
+    </ul>
   </section>
   <footer>* Equal contribution</footer>
 </main>

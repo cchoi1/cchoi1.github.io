@@ -39,6 +39,8 @@ h3 a { text-decoration-color: transparent; }
 .venue { font-style: italic; }
 .award { font-weight: 500; font-style: normal; }
 .paper .links { margin-top: 3px; }
+.brief { font-size: 1rem; line-height: 1.5; }
+.brief li + li { margin-top: 10px; }
 footer { margin-top: 56px; color: var(--soft); font-size: 1rem; }
 
 .single { max-width: 720px; }
